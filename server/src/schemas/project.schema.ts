@@ -149,6 +149,12 @@ export class Project {
 
   @Prop({ type: Types.ObjectId, ref: 'Form' })
   migratedFromFormId?: Types.ObjectId;
+
+  @Prop({ default: Date.now })
+  createdAt: Date;
+
+  @Prop({ default: Date.now })
+  updatedAt: Date;
 }
 
 export const ProjectSchema = SchemaFactory.createForClass(Project);
